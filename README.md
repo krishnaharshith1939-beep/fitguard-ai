@@ -1,38 +1,28 @@
 # FitGuard AI
 
-A responsive React and TypeScript fitness guidance dashboard with Tailwind CSS and Lucide icons.
+A responsive React and TypeScript fitness guidance dashboard built with Tailwind CSS and Lucide icons.
 
 ## Run locally
 
-Install Node.js 20 or newer with pnpm 9, then from this folder run:
+Install Node.js 20 or newer with pnpm 9, then run from this folder:
 
 ```sh
 pnpm install
 pnpm dev
 ```
 
-To create a production build, run `pnpm build`.
+Create a production build with `pnpm build`.
 
-## Publish to GitHub
+## GitHub repository
 
-Create an empty GitHub repository, then from this folder run:
+Private repository: [github.com/krishnaharshith1939-beep/fitguard-ai](https://github.com/krishnaharshith1939-beep/fitguard-ai). GitHub Actions builds pushes and pull requests to `main`.
 
-```sh
-git init -b main
-git add .
-git commit -m "Build FitGuard AI app"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-The GitHub Actions workflow builds every push and pull request to `main`.
-
-## What’s included
+## Features
 
 - Personalized onboarding with adaptive track selection, equipment, goals, and joint flags.
-- Recovery check-in, exercise substitutions, rest timer, workout logging, streaks, and progression guidance.
-- Symptom intake with a red-flag emergency gate, educational next steps, and mock specialist cards.
-- Daily water, sleep, and step habits plus cautious nutrition estimates and under-18 guardrails.
+- Recovery check-ins, exercise substitutions, rest timers, workout logging, streaks, and progression guidance.
+- Symptom intake with an emergency red-flag gate, educational next steps, and mock specialist cards.
+- Water, sleep, and step habits plus cautious nutrition estimates and under-18 guardrails.
 - Responsive mobile navigation, dark mode, and browser `localStorage` persistence.
 
-Provider cards use clearly labeled mock data and are ready to be connected to a verified directory API.
+Provider cards use mock data and can be connected to a verified local directory API.
